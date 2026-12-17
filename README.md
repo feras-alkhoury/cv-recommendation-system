@@ -26,11 +26,17 @@ Technologies Used
 Project Structure
 
 CV-Recommendation-System/
+
 │
+
 ├── main.py
+
 ├── knowledge_base.txt
+
 ├── requirements.txt
+
 ├── README.md
+
 └── .gitignore
 
 Installation
