@@ -1,0 +1,15 @@
+Backend Development: python, sql, databases, fastapi, postgresql
+AI & Machine Learning: python, math, data, numpy, pandas, pytorch, tensorflow
+Cybersecurity: linux, networks, python, security
+Frontend Development: html, css, javascript, react
+Mobile Development: flutter, dart, android, ios, swift
+Cloud & DevOps: linux, docker, cloud, aws, azure, ci/cd
+Data Analytics: python, sql, excel, power bi, statistics
+Game Development: python, c#, c++, unity, unreal engine, game physics, 3d mathematics
+Networking & System Adminstration: linux, windows server, networking, tcp, ip, dns, dhcp, bash, powershell
+Software Testing & QA: python, pytest, unittest, selenium, playwright, postman, api testing, unit testing, integration testing, automation testing
+Site Reliability Engineering: linux, python, bash, docker, kubernetes, prometheus, grafana, datadog, monitoring, alerting, incident management
+Data Engineering: python, sql, postgresql, apache spark, airflow, kafka, etl, data pipelines, redis, data warehousing
+IT Support & Technical Support: linux, windows, windows server, networking, tcp, ip, dns, dhcp, active directory, powershell, bash, troubleshooting, ticketing systems, help desk
+API Development & Integration: python, fastapi, flask, django, rest apis, graphql, json, jwt, oauth2, postman, webhooks, api documentation
+Blockchain Development: python, solidity, javascript, ethereum, smart contracts, web3, cryptography
